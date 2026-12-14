@@ -1,2 +1,16 @@
-# All-oufits-to-monika-after-story-mod-spirte
-This Monika After Story mod adds a collection of clothing-related .gift files, allowing players to give Monika more outfits! It includes dresses, sweaters, hoodies, cosplay costumes, seasonal clothes, and accessories. Install the matching spritepacks to let Monika wear her new outfits and expand her wardrobe!
+
+<div align="center">
+
+<img src="assets/ascii_art_red.png" width="220" alt="MAS PROJECTOR"/>
+
+# 🔴 MAS PROJECTOR — ALL OUTFITS
+
+**A Python-powered project for exploring and showcasing all outfits.**
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
+
+[Features](#-features) • [Gallery](#-gallery) • [Installation](#-installation) • [Roadmap](#-roadmap)
+
+</div>
