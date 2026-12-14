@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/ascii_art_red.png" width="220" alt="MAS PROJECTOR"/>
+<img src="assets/ascii_art_red.png" width="220" alt="ascii_art_red.png"/>
 
 # 🔴 MAS PROJECTOR — ALL OUTFITS
 
